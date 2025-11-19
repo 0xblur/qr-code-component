@@ -26,16 +26,22 @@
     </style>
     <link rel="stylesheet" href="style.css" />
   </head>
-  <body>
-    <div class="qr">
-      <main class="qr__image"></main>
-      <div class="qr__primary-text"></div>
-      <div class="qr__secondary-text"></div>
-    </div>
-    Improve your front-end skills by building projects Scan the QR code to visit
-    Frontend Mentor and take your coding skills to the next level
-
-    <div class="attribution">
+  <div class="root">
+    <body>
+      <div class="qr">
+        <img class="qr__image" src="./images/image-qr-code.png" alt="QR Code" />
+        <div class="qr__text qr__text--primary">
+          <p>Improve your front-end skills by building projects</p>
+        </div>
+        <div class="qr__text qr__text--secondary">
+          <p>
+            Scan the QR code to visit Frontend Mentor and take your coding
+            skills to the next level
+          </p>
+        </div>
+      </div>
+    </body>
+    <footer class="attribution">
       Challenge by
       <a href="https://www.frontendmentor.io?ref=challenge" target="_blank"
         >Frontend Mentor</a
